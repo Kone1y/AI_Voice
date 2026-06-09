@@ -5,3 +5,10 @@ voxcpm.egg-info
 .DS_Store
 ./pretrained_models/
 app_local.py
+
+# Module files - large model weights
+module_for_VoxCPM/pretrained_models/
+module_for_VoxCPM/*.mp4
+
+# Generated audio (optional, uncomment to exclude)
+# module_for_VoxCPM/*.wav
